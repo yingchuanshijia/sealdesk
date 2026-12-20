@@ -6,17 +6,17 @@
     💻 平台：Windows x64<br/>
     📦 形态：安装包 · 单文件版 · 免安装 zip<br/>
     🔏 能力：印章库 · 多页 · 骑缝 · 关键字定位 · 批量签署 · 验签<br/>
-    📖 <a href="https://cannonpao.github.io/sealdesk/">使用文档</a>
+    📖 <a href="https://yingchuanshijia.github.io/sealdesk/">使用文档</a>
   </p>
   <p>
-    <img alt="stars" src="https://img.shields.io/github/stars/cannonpao/sealdesk?style=flat-square&amp;label=STARS&amp;labelColor=24292f&amp;color=e3b341" />
-    <img alt="forks" src="https://img.shields.io/github/forks/cannonpao/sealdesk?style=flat-square&amp;label=FORKS&amp;labelColor=24292f&amp;color=3fb950" />
-    <img alt="issues" src="https://img.shields.io/github/issues/cannonpao/sealdesk?style=flat-square&amp;label=ISSUES&amp;labelColor=24292f&amp;color=58a6ff" />
-    <img alt="release" src="https://img.shields.io/github/v/release/cannonpao/sealdesk?style=flat-square&amp;label=RELEASE&amp;labelColor=24292f&amp;color=a371f7" />
+    <img alt="stars" src="https://img.shields.io/github/stars/yingchuanshijia/sealdesk?style=flat-square&amp;label=STARS&amp;labelColor=24292f&amp;color=e3b341" />
+    <img alt="forks" src="https://img.shields.io/github/forks/yingchuanshijia/sealdesk?style=flat-square&amp;label=FORKS&amp;labelColor=24292f&amp;color=3fb950" />
+    <img alt="issues" src="https://img.shields.io/github/issues/yingchuanshijia/sealdesk?style=flat-square&amp;label=ISSUES&amp;labelColor=24292f&amp;color=58a6ff" />
+    <img alt="release" src="https://img.shields.io/github/v/release/yingchuanshijia/sealdesk?style=flat-square&amp;label=RELEASE&amp;labelColor=24292f&amp;color=a371f7" />
   </p>
   <p>
-    <a href="https://cannonpao.github.io/sealdesk/"><img alt="使用文档" src="https://img.shields.io/badge/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3-%E5%9C%A8%E7%BA%BF%E6%9F%A5%E7%9C%8B-0078d6?style=flat-square" /></a>
-    <a href="https://github.com/cannonpao/sealdesk/releases"><img alt="GitHub Releases" src="https://img.shields.io/badge/GitHub%20Releases-%E4%B8%8B%E8%BD%BD%E5%AE%89%E8%A3%85-2ea44f?style=flat-square" /></a>
+    <a href="https://yingchuanshijia.github.io/sealdesk/"><img alt="使用文档" src="https://img.shields.io/badge/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3-%E5%9C%A8%E7%BA%BF%E6%9F%A5%E7%9C%8B-0078d6?style=flat-square" /></a>
+    <a href="https://github.com/yingchuanshijia/sealdesk/releases"><img alt="GitHub Releases" src="https://img.shields.io/badge/GitHub%20Releases-%E4%B8%8B%E8%BD%BD%E5%AE%89%E8%A3%85-2ea44f?style=flat-square" /></a>
     <a href="https://pan.baidu.com/s/5JR3ZFjRdOO1c2FaHI9OBWw"><img alt="百度网盘" src="https://img.shields.io/badge/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98-%E5%A4%87%E7%94%A8%E4%B8%8B%E8%BD%BD-06a9fc?style=flat-square" /></a>
     <img alt="本机运行" src="https://img.shields.io/badge/%E6%9C%AC%E6%9C%BA%E8%BF%90%E8%A1%8C-%E4%B8%8D%E8%81%94%E7%BD%91-6f42c1?style=flat-square" />
   </p>
@@ -48,11 +48,11 @@
 
 | 形态 | 文件 | 大小 | 怎么用 |
 |---|---|---|---|
-| 安装包 | [SealDesk-Setup-0.4.0.exe](https://github.com/cannonpao/sealdesk/releases/download/v0.4.0/SealDesk-Setup-0.4.0.exe) | 66.88 MB | 装到本机，有开始菜单项，可从「应用」里卸载 |
-| 单文件便携版 | [SealDesk-Portable-0.4.0.exe](https://github.com/cannonpao/sealdesk/releases/download/v0.4.0/SealDesk-Portable-0.4.0.exe) | 66.60 MB | 双击即用，不安装；不想要了直接删文件 |
-| 免安装 zip | [SealDesk-0.4.0-x64.zip](https://github.com/cannonpao/sealdesk/releases/download/v0.4.0/SealDesk-0.4.0-x64.zip) | 104.03 MB | 解压到任意目录，进目录运行 exe |
+| 安装包 | [SealDesk-Setup-0.4.0.exe](https://github.com/yingchuanshijia/sealdesk/releases/download/v0.4.0/SealDesk-Setup-0.4.0.exe) | 66.88 MB | 装到本机，有开始菜单项，可从「应用」里卸载 |
+| 单文件便携版 | [SealDesk-Portable-0.4.0.exe](https://github.com/yingchuanshijia/sealdesk/releases/download/v0.4.0/SealDesk-Portable-0.4.0.exe) | 66.60 MB | 双击即用，不安装；不想要了直接删文件 |
+| 免安装 zip | [SealDesk-0.4.0-x64.zip](https://github.com/yingchuanshijia/sealdesk/releases/download/v0.4.0/SealDesk-0.4.0-x64.zip) | 104.03 MB | 解压到任意目录，进目录运行 exe |
 
-- **GitHub Releases**：<https://github.com/cannonpao/sealdesk/releases>
+- **GitHub Releases**：<https://github.com/yingchuanshijia/sealdesk/releases>
 - **百度网盘（备用下载）**：<https://pan.baidu.com/s/5JR3ZFjRdOO1c2FaHI9OBWw> —— 文件夹「SealDesk签章台」，永久有效
 
 > Windows 首次运行可能弹「Windows 已保护你的电脑」：点「更多信息 → 仍要运行」。
@@ -74,7 +74,7 @@
 - 确认框统一为应用内样式（删印章、删图层、拖图入库、关窗提醒）
 - 单份签署「另存为」默认落在源 PDF 所在文件夹；缩略图栏收起按钮更醒目
 
-完整说明见 [v0.4.0 更新说明](https://github.com/cannonpao/sealdesk/releases/tag/v0.4.0)，更早版本见 [CHANGELOG.md](CHANGELOG.md)。
+完整说明见 [v0.4.0 更新说明](https://github.com/yingchuanshijia/sealdesk/releases/tag/v0.4.0)，更早版本见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 更多截图
 
@@ -84,7 +84,7 @@
 
 ## 问题反馈
 
-请到 [Issues](https://github.com/cannonpao/sealdesk/issues) 反馈问题，附上复现步骤和截图。
+请到 [Issues](https://github.com/yingchuanshijia/sealdesk/issues) 反馈问题，附上复现步骤和截图。
 
 ---
 
