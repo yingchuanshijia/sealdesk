@@ -27,8 +27,8 @@
 
 | 形态 | 文件 | 大小 | 怎么用 |
 |---|---|---|---|
-| 安装包 | [SealDesk-安装包-0.4.0.exe](https://github.com/cannonpao/sealdesk/releases/download/v0.4.0/SealDesk-安装包-0.4.0.exe) | 66.88 MB | 装到本机，有开始菜单项，可从「应用」里卸载 |
-| 单文件便携版 | [SealDesk-单文件版-0.4.0.exe](https://github.com/cannonpao/sealdesk/releases/download/v0.4.0/SealDesk-单文件版-0.4.0.exe) | 66.60 MB | 双击即用，不安装；不想要了直接删文件 |
+| 安装包 | [SealDesk-Setup-0.4.0.exe](https://github.com/cannonpao/sealdesk/releases/download/v0.4.0/SealDesk-Setup-0.4.0.exe) | 66.88 MB | 装到本机，有开始菜单项，可从「应用」里卸载 |
+| 单文件便携版 | [SealDesk-Portable-0.4.0.exe](https://github.com/cannonpao/sealdesk/releases/download/v0.4.0/SealDesk-Portable-0.4.0.exe) | 66.60 MB | 双击即用，不安装；不想要了直接删文件 |
 | 免安装 zip | [SealDesk-0.4.0-x64.zip](https://github.com/cannonpao/sealdesk/releases/download/v0.4.0/SealDesk-0.4.0-x64.zip) | 104.03 MB | 解压到任意目录，进目录运行 exe |
 
 - **GitHub Releases**：<https://github.com/cannonpao/sealdesk/releases>
