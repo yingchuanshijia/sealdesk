@@ -53,7 +53,7 @@
 | 免安装 zip | [SealDesk-0.4.0-x64.zip](https://github.com/yingchuanshijia/sealdesk/releases/download/v0.4.0/SealDesk-0.4.0-x64.zip) | 104.03 MB | 解压到任意目录，进目录运行 exe |
 
 - **GitHub Releases**：<https://github.com/yingchuanshijia/sealdesk/releases>
-- **百度网盘（备用下载）**：<https://pan.baidu.com/s/5JR3ZFjRdOO1c2FaHI9OBWw> —— 文件夹「SealDesk签章台」，永久有效
+- **百度网盘（备用下载）**：<https://pan.baidu.com/s/5JR3ZFjRdOO1c2FaHI9OBWw> —— 文件夹「签章台 · SealDesk」→「签章台_v0.4.0」，永久有效、无提取码
 
 > Windows 首次运行可能弹「Windows 已保护你的电脑」：点「更多信息 → 仍要运行」。
 
