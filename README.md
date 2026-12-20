@@ -1,9 +1,27 @@
-# 签章台 · SealDesk
+<div align="center">
+  <img src="images/logo.png" width="120" height="120" alt="签章台 SealDesk" />
+  <h1>签章台 · SealDesk</h1>
+  <p>给 PDF 盖<b>真数字签名</b>的 Windows 桌面软件</p>
+  <p>
+    💻 平台：Windows x64<br/>
+    📦 形态：安装包 · 单文件版 · 免安装 zip<br/>
+    🔏 能力：印章库 · 多页 · 骑缝 · 关键字定位 · 批量签署 · 验签
+  </p>
+  <p>
+    <img alt="stars" src="https://img.shields.io/github/stars/cannonpao/sealdesk?style=flat-square&amp;label=STARS&amp;labelColor=24292f&amp;color=e3b341" />
+    <img alt="forks" src="https://img.shields.io/github/forks/cannonpao/sealdesk?style=flat-square&amp;label=FORKS&amp;labelColor=24292f&amp;color=3fb950" />
+    <img alt="issues" src="https://img.shields.io/github/issues/cannonpao/sealdesk?style=flat-square&amp;label=ISSUES&amp;labelColor=24292f&amp;color=58a6ff" />
+    <img alt="release" src="https://img.shields.io/github/v/release/cannonpao/sealdesk?style=flat-square&amp;label=RELEASE&amp;labelColor=24292f&amp;color=a371f7" />
+  </p>
+  <p>
+    <a href="https://github.com/cannonpao/sealdesk/releases"><img alt="GitHub Releases" src="https://img.shields.io/badge/GitHub%20Releases-%E4%B8%8B%E8%BD%BD%E5%AE%89%E8%A3%85-2ea44f?style=flat-square" /></a>
+    <a href="https://pan.baidu.com/s/5JR3ZFjRdOO1c2FaHI9OBWw"><img alt="百度网盘" src="https://img.shields.io/badge/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98-%E5%A4%87%E7%94%A8%E4%B8%8B%E8%BD%BD-06a9fc?style=flat-square" /></a>
+    <img alt="本机运行" src="https://img.shields.io/badge/%E6%9C%AC%E6%9C%BA%E8%BF%90%E8%A1%8C-%E4%B8%8D%E8%81%94%E7%BD%91-6f42c1?style=flat-square" />
+  </p>
+</div>
 
-给 PDF 盖**真数字签名**的 Windows 桌面软件 —— 不是「贴一张图」那种假章：
-签完之后文件被改动**任何一个字节**都会被验出来，软件内置验签。
+不是「贴一张图」那种假章：签完之后文件被改动**任何一个字节**都会被验出来，软件内置验签。
 全程本机运行：不联网、不需要服务器、不收月费。
-
 ![整窗界面](images/shot_带缩略图_全窗.png)
 
 ## 能做什么
