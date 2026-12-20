@@ -5,7 +5,8 @@
   <p>
     💻 平台：Windows x64<br/>
     📦 形态：安装包 · 单文件版 · 免安装 zip<br/>
-    🔏 能力：印章库 · 多页 · 骑缝 · 关键字定位 · 批量签署 · 验签
+    🔏 能力：印章库 · 多页 · 骑缝 · 关键字定位 · 批量签署 · 验签<br/>
+    📖 <a href="https://cannonpao.github.io/sealdesk/">使用文档</a>
   </p>
   <p>
     <img alt="stars" src="https://img.shields.io/github/stars/cannonpao/sealdesk?style=flat-square&amp;label=STARS&amp;labelColor=24292f&amp;color=e3b341" />
@@ -14,6 +15,7 @@
     <img alt="release" src="https://img.shields.io/github/v/release/cannonpao/sealdesk?style=flat-square&amp;label=RELEASE&amp;labelColor=24292f&amp;color=a371f7" />
   </p>
   <p>
+    <a href="https://cannonpao.github.io/sealdesk/"><img alt="使用文档" src="https://img.shields.io/badge/%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3-%E5%9C%A8%E7%BA%BF%E6%9F%A5%E7%9C%8B-0078d6?style=flat-square" /></a>
     <a href="https://github.com/cannonpao/sealdesk/releases"><img alt="GitHub Releases" src="https://img.shields.io/badge/GitHub%20Releases-%E4%B8%8B%E8%BD%BD%E5%AE%89%E8%A3%85-2ea44f?style=flat-square" /></a>
     <a href="https://pan.baidu.com/s/5JR3ZFjRdOO1c2FaHI9OBWw"><img alt="百度网盘" src="https://img.shields.io/badge/%E7%99%BE%E5%BA%A6%E7%BD%91%E7%9B%98-%E5%A4%87%E7%94%A8%E4%B8%8B%E8%BD%BD-06a9fc?style=flat-square" /></a>
     <img alt="本机运行" src="https://img.shields.io/badge/%E6%9C%AC%E6%9C%BA%E8%BF%90%E8%A1%8C-%E4%B8%8D%E8%81%94%E7%BD%91-6f42c1?style=flat-square" />
