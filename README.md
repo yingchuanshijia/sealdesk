@@ -42,18 +42,18 @@
 
 ## 下载
 
-最新版本：**v0.4.0**（2026-12-15）
+最新版本：**v0.4.1**（2026-12-24）
 
 三种形态，功能完全一样，任选一种：
 
 | 形态 | 文件 | 大小 | 怎么用 |
 |---|---|---|---|
-| 安装包 | [SealDesk-Setup-0.4.0.exe](https://github.com/yingchuanshijia/sealdesk/releases/download/v0.4.0/SealDesk-Setup-0.4.0.exe) | 66.88 MB | 装到本机，有开始菜单项，可从「应用」里卸载 |
-| 单文件便携版 | [SealDesk-Portable-0.4.0.exe](https://github.com/yingchuanshijia/sealdesk/releases/download/v0.4.0/SealDesk-Portable-0.4.0.exe) | 66.60 MB | 双击即用，不安装；不想要了直接删文件 |
-| 免安装 zip | [SealDesk-0.4.0-x64.zip](https://github.com/yingchuanshijia/sealdesk/releases/download/v0.4.0/SealDesk-0.4.0-x64.zip) | 104.03 MB | 解压到任意目录，进目录运行 exe |
+| 安装包 | [SealDesk-Setup-0.4.1.exe](https://github.com/yingchuanshijia/sealdesk/releases/download/v0.4.1/SealDesk-Setup-0.4.1.exe) | 66.89 MB | 装到本机，有开始菜单项，可从「应用」里卸载 |
+| 单文件便携版 | [SealDesk-Portable-0.4.1.exe](https://github.com/yingchuanshijia/sealdesk/releases/download/v0.4.1/SealDesk-Portable-0.4.1.exe) | 66.61 MB | 双击即用，不安装；不想要了直接删文件 |
+| 免安装 zip | [SealDesk-0.4.1-x64.zip](https://github.com/yingchuanshijia/sealdesk/releases/download/v0.4.1/SealDesk-0.4.1-x64.zip) | 104.04 MB | 解压到任意目录，进目录运行 exe |
 
 - **GitHub Releases**：<https://github.com/yingchuanshijia/sealdesk/releases>
-- **百度网盘（备用下载）**：<https://pan.baidu.com/s/5JR3ZFjRdOO1c2FaHI9OBWw> —— 文件夹「签章台 · SealDesk」→「签章台_v0.4.0」，永久有效、无提取码
+- **百度网盘（备用下载）**：<https://pan.baidu.com/s/5JR3ZFjRdOO1c2FaHI9OBWw> —— 文件夹「签章台 · SealDesk」→「签章台_v0.4.1」，永久有效、无提取码
 
 > Windows 首次运行可能弹「Windows 已保护你的电脑」：点「更多信息 → 仍要运行」。
 
@@ -63,18 +63,16 @@
 - **exe 未做代码签名**，首次运行 Windows 会弹「未知发布者」提示，属正常现象。
 - **没有时间戳（TSA）**：签名时间取本机时间。
 - **扫描件没有文字层**：关键字定位找不到东西，需要手动拖章框。
-- **自动更新尚未接通**：有新版本请手动下载安装；覆盖安装不影响印章库与设置（数据目录 `%APPDATA%\SealDesk\`）。
+- **新版本需要手动下载安装**：应用发现新版本后会提示，点击「前往下载」打开下载页；覆盖安装不影响印章库与设置（数据目录 `%APPDATA%\SealDesk\`）。
 - 骑缝章的位置按参数计算（起止页、占比、边距），不能在页面上拖框。
 
-## 最近更新 · v0.4.0
+## 最近更新 · v0.4.1
 
-- 章型成为印章自己的属性 —— 四档预设：公章 40×40 mm、合同 / 财务专用章 42×42 mm、人名方章 18×18 mm、自定义（自填名称与宽高）
-- 添加印章时一次填完名称、章型、宽高
-- 点章只选中不建图层，点 PDF 页面才落层；Esc 或鼠标右键取消选中
-- 确认框统一为应用内样式（删印章、删图层、拖图入库、关窗提醒）
-- 单份签署「另存为」默认落在源 PDF 所在文件夹；缩略图栏收起按钮更醒目
+- 设置改为菜单式：运行环境悬停查看，数据与配置点击弹窗，关于悬停展开、点击「关于 / 更新说明」弹窗
+- 启动后自动检查新版本，有更新时提示并可直接前往下载
+- 窗口默认最大化启动
 
-完整说明见 [v0.4.0 更新说明](https://github.com/yingchuanshijia/sealdesk/releases/tag/v0.4.0)，更早版本见 [CHANGELOG.md](CHANGELOG.md)。
+完整说明见 [v0.4.1 更新说明](https://github.com/yingchuanshijia/sealdesk/releases/tag/v0.4.1)，更早版本见 [CHANGELOG.md](CHANGELOG.md)。
 
 ## 更多截图
 
